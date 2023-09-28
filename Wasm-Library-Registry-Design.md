@@ -52,3 +52,18 @@ A registry service for Wasm libraries allows users to quickly query for already 
 1. Each candidate will give a summary about the project build capabilities (i.e., build target, configurations, and instructions, etc.) to let users understand whether it can be used as a dependency. The summary is automatically extracted from project metadata, without the need of manually scrutinizing these tech details.
 1. A lot of projects are well organized or defined so that their dependencies are well described in CMake or .sln files. In that case, tools may help auto extract such information, use them to search in the registry, and recommend the identified candidates to developers.
 
+### Import
+
+1. When the user identifies a ported library and wants to integrate it into the project:
+1. Clones the library from GitHub or npm.
+1. If the ported library is distributed as an archive file or library binary, the user needs to modify the project build script (i.e., CMake or autotools) with proper compiler and linker flags to get it integrated.
+1. If the ported library is distributed as source code:
+    1. The user has to look for any build instructions (i.e., readme file or build script) available in the repo and tries to compile the ported library based on that.  The building process might be conducted automatically if a build script is provided, otherwise the user needs to manually execute every command for it.
+    1. Errors might happen if the build toolchain, source code and related pre-acquisitions (i.e., a dependency of the ported library) are not properly configured. The user bounces between build instructions and command terminal to resolve errors.
+    1. Integrates the ported library into the current project after a successful build.
+As described above, for most available libraries at GitHub or npm, they don’t have a unified distribution format and standardized metadata defining information like build toolchains, configurations, and commands etc. It usually requires manual efforts to set up the project, manage dependencies, and control the overall workflow for building.
+
+A registry service for Wasm libraries ensures the imported libraries from the registry already have a standardized metadata file with sufficient information provided. The use case would be optimized as:
+1. Import the dependency via a simple command or a click.
+That’s it! Webnizer will handle the import process automatically based on the metadata: fetch the source code, resolve dependencies, setup build steps and package configurations.
+ 
