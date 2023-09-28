@@ -33,6 +33,9 @@ When users have a project or codebase in C/C++ with several dependent libraries 
 * Import candidate ported library and integrate it with current project.
 * Publish the ported project to public databases (i.e., npm, GitHub, etc.) for distribution and sharing.
 
+![Screenshot from 2023-09-28 16-34-15](https://github.com/intel/webinizer/assets/722868/75d075d9-b9ae-4154-861e-cecf1b80498b)
+
+
 ### Query
 
 When a user wants to query for a ported dependency of the project:
