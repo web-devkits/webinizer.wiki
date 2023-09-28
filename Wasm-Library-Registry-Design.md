@@ -54,7 +54,7 @@ A registry service for Wasm libraries allows users to quickly query for already 
 
 ### Import
 
-1. When the user identifies a ported library and wants to integrate it into the project:
+When the user identifies a ported library and wants to integrate it into the project:
 1. Clones the library from GitHub or npm.
 1. If the ported library is distributed as an archive file or library binary, the user needs to modify the project build script (i.e., CMake or autotools) with proper compiler and linker flags to get it integrated.
 1. If the ported library is distributed as source code:
@@ -67,3 +67,18 @@ A registry service for Wasm libraries ensures the imported libraries from the re
 1. Import the dependency via a simple command or a click.
 That’s it! Webnizer will handle the import process automatically based on the metadata: fetch the source code, resolve dependencies, setup build steps and package configurations.
  
+### Publish
+
+When the user successfully ports a library to Wasm and wants to publish it to a public database so that it could be reused by others:
+
+1. Wraps up the work by committing all the modifications needed for a successful build into the repo.
+1. Documents the build instructions and configurations properly, usually described in a readme file or providing a build script.
+1. Uploads the project to GitHub or npm for distribution.
+
+This is a basic routine for developers to share their work around. However, this in turn will introduce issues we described in [Query](https://docs.google.com/document/d/1Fy5YxqP616gZ0yfBFKlLHX8fZJdDyE1PmQsV6PrcVaA/edit#heading=h.lwg9yc70fdxn) and [Import](https://docs.google.com/document/d/1Fy5YxqP616gZ0yfBFKlLHX8fZJdDyE1PmQsV6PrcVaA/edit#heading=h.s7x7y48kmtll) use cases – ported libraries are dispersedly distributed in different public databases, and they lack unified distribution format and standardized metadata describing a library for its consumer.
+
+A registry service for Wasm libraries requires developers to publish their work with standardized metadata. It should contain sufficient information (i.e., build instructions, dependencies, package configurations, etc.) for building, which ensures other users can reuse and consistently reproduce the build results. The use case would be optimized as:
+
+1. Publish the project via a simple command or a click.
+
+Similar to the [Query](https://docs.google.com/document/d/1Fy5YxqP616gZ0yfBFKlLHX8fZJdDyE1PmQsV6PrcVaA/edit#heading=h.lwg9yc70fdxn) use case, all the steps needed will be handled automatically by Webnizer behind the scenes, including finalizing the metadata, packaging the project and uploading to the registry.
