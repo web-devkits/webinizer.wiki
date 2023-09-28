@@ -13,3 +13,5 @@ In practice, we’re also working on creating a PoC of registry service based on
 
 The metadata for the Wasm registry is complementary to npm package metadata. We’ll inherit fields from npm for project basic stats, such as **name, version, description, repository, dependencies, etc.** In addition, we also need customized fields for Wasm registry, describing information needed for a successful build of a library, as well as package configurations required by other libraries that depend on it.
 Below is a mockup for Wasm registry metadata, with both fields inherited from npm registry metadata and customized for Wasm registry. Detailed explanations of each field added for Wasm registry are as below.
+
+![10000201000004BB00000800E3B943A46ACD34B8](https://github.com/intel/webinizer/assets/722868/66931fed-a0f0-4a66-b916-2e01b931cb44)
