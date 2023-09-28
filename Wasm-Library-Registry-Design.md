@@ -42,8 +42,6 @@ When a user wants to query for a ported dependency of the project:
 
 1. To get started, the user searches related keywords (i.e., wasm <library_name>) on npm or GitHub to find out if there are any existing projects providing useful or similar functionalities to reuse before actually building everything from the ground.
 1. Go through the documents and possibly build instructions of each candidate project carefully to understand if it’s something useful. The user usually cares about:
-![10000201000002B7000001205753B776FA903985](https://github.com/intel/webinizer/assets/722868/f5910c19-93ba-4ec4-9956-7b39ee22e5fa)
-
    1. What’s the runtime environment of the library? Web or Node?
    1. How is the library distributed? Source code, archive file, shared library, or JS module?
    1. How to build the library from source, what build configuration is used and how to integrate it with the current project?
