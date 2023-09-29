@@ -105,7 +105,7 @@ For npm and [cargo](https://doc.rust-lang.org/cargo/reference/resolver.html), bo
 
 For [vcpkg](https://learn.microsoft.com/en-us/vcpkg/users/versioning.concepts), which is a C/C++ package manager, will install the oldest version within compatible range to ensure no upgrades are performed automatically when a new version is released.
 
-Both are aiming to ensure the install result is reproducible from time to time. We’re fine with both methods and will choose one in the development phase after some detailed evaluations.
+Both are aiming to ensure the install result is reproducible from over time. We’re fine with both methods and will choose one in the development phase after detailed evaluation.
 
 ### 6. Toolchain version management
 
