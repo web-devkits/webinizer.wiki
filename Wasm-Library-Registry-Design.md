@@ -31,7 +31,7 @@ When users have a project or codebase in C/C++ with several dependent libraries 
 
 * Query for already ported dependent libraries for what they are porting from native to Wasm.
 * Import candidate ported library and integrate it with current project.
-* Publish the ported project to public databases (i.e., npm, GitHub, etc.) for distribution and sharing.
+* Publish the ported project to public repositories (i.e., npm, GitHub, etc.) for distribution and sharing.
 
 ![10000201000002B7000001205753B776FA903985](https://github.com/intel/webinizer/assets/722868/c509c8ef-46a9-4a2c-82df-c27a9abbd2a5)
 
