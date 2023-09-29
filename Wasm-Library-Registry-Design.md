@@ -2,7 +2,7 @@
 
 A lot of developers have tried to port native projects into Wasm to bring them to the web. When building C/C++ projects, we have tools like [vcpkg](https://vcpkg.io/en/index.html) for acquiring and managing libraries we need for the project. For Node.js projects, we also have mature registry services and powerful CLI tools, such as [npm](https://www.npmjs.com/), to manage different packages.
 
-For ported libraries from native to Wasm, we don’t have such a service providing dedicated registry and package management. Some developers choose to publish the ported libraries to npm (i.e., [FFmpeg](https://www.npmjs.com/package/@ffmpeg/core)), and we also have [Emscripten-ports](https://github.com/emscripten-ports) group on GitHub that holds several Emscripten ported libraries, which could be easily pulled in into Emscripten build through command line options. However, more out there are ported libraries scattered around.
+For ported libraries from native to Wasm, we don’t have such a service providing dedicated registry and package management. Some developers choose to publish the ported libraries to npm (i.e., [FFmpeg](https://www.npmjs.com/package/@ffmpeg/core)), and we also have [Emscripten-ports](https://github.com/emscripten-ports) group on GitHub that holds several Emscripten ported libraries, which could be easily pulled in into Emscripten build through command line options. However, there are many ported libraries scattered around.
 
 Therefore, we’d like to have a registry for these ported Wasm libraries to gather these great works together and improve their reusability.
 
