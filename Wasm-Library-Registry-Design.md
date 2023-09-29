@@ -12,7 +12,7 @@ To reuse a ported native library, there are briefly 3 possible ways:
 
 a) Statically link to the main project and build together.
 
-In the case of statically linking with Emscripten, dependent libraries will be linked to the main project to get a standalone application with no external dependencies. Most native build systems work with Emscripten in this way with little or no changes [1]. It usually provides better performance and smaller code size over dynamic  linking, but less flexibility.
+In the case of statically linking with Emscripten, dependent libraries will be linked to the main project to get a standalone application with no external dependencies. Most native build systems work with Emscripten in this way with [little or no changes](https://emscripten.org/docs/compiling/Dynamic-Linking.html). It usually provides better performance and smaller code size over dynamic  linking, but less flexibility.
 
 b) Pre-built into a Wasm module and dynamically linked to the main project.
 
