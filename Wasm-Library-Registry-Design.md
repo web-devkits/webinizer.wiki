@@ -78,7 +78,7 @@ When the user successfully ports a library to Wasm and wants to publish it to a 
 1. Documents the build instructions and configurations properly, usually described in a readme file or providing a build script.
 1. Uploads the project to GitHub or npm for distribution.
 
-This is a basic routine for developers to share their work around. However, this in turn will introduce issues we described in [Query](https://docs.google.com/document/d/1Fy5YxqP616gZ0yfBFKlLHX8fZJdDyE1PmQsV6PrcVaA/edit#heading=h.lwg9yc70fdxn) and [Import](https://docs.google.com/document/d/1Fy5YxqP616gZ0yfBFKlLHX8fZJdDyE1PmQsV6PrcVaA/edit#heading=h.s7x7y48kmtll) use cases – ported libraries are dispersedly distributed in different public databases, and they lack unified distribution format and standardized metadata describing a library for its consumer.
+This is a basic routine for developers to share their work around. However, this in turn will introduce issues we described in [Query](https://docs.google.com/document/d/1Fy5YxqP616gZ0yfBFKlLHX8fZJdDyE1PmQsV6PrcVaA/edit#heading=h.lwg9yc70fdxn) and [Import](https://docs.google.com/document/d/1Fy5YxqP616gZ0yfBFKlLHX8fZJdDyE1PmQsV6PrcVaA/edit#heading=h.s7x7y48kmtll) use cases – ported libraries are distributed in different public databases, and they lack unified distribution format and standardized metadata describing a library for its consumer.
 
 A registry service for Wasm libraries requires developers to publish their work with standardized metadata. It should contain sufficient information (i.e., build instructions, dependencies, package configurations, etc.) for building, which ensures other users can reuse and consistently reproduce the build results. The use case would be optimized as:
 
