@@ -85,3 +85,5 @@ A registry service for Wasm libraries requires developers to publish their work 
 1. Publish the project via a simple command or a click.
 
 Similar to the [Query](https://docs.google.com/document/d/1Fy5YxqP616gZ0yfBFKlLHX8fZJdDyE1PmQsV6PrcVaA/edit#heading=h.lwg9yc70fdxn) use case, all the steps needed will be handled automatically by Webnizer behind the scenes, including finalizing the metadata, packaging the project and uploading to the registry.
+
+[[Registry-for-ported-WebAssembly-libraries]]
