@@ -1,1 +1,1 @@
-We welcome feedback on design proposals in this wiki - please [create an issue](https://github.com/intel/webinizer/issues/new?labels=feedback&title=%5Bfeedback%5D)
+**We welcome feedback on design proposals in this wiki - please [create an issue](https://github.com/intel/webinizer/issues/new?labels=feedback&title=%5Bfeedback%5D)**
