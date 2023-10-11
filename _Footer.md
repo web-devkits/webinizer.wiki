@@ -1,0 +1,1 @@
+We welcome feedback on desing proposals in this wiki - please (create an issue)[https://github.com/intel/webinizer/issues/new?labels=feedback]
